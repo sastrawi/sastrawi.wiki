@@ -4,3 +4,6 @@
 
 2. Arifin, A.Z., I.P.A.K. Mahendra dan H.T. Ciptaningtyas. 2009. "Enhanced Confix Stripping Stemmer and Ants Algorithm for Classifying News Document in Indonesian Language", Proceeding of International Conference on Information & Communication Technology and Systems (ICTS)
     - [http://personal.its.ac.id/files/pub/2623-agusza-baru%2021%20d%20VIP%20enhanced-confix-stripping-stem.pdf](http://personal.its.ac.id/files/pub/2623-agusza-baru%2021%20d%20VIP%20enhanced-confix-stripping-stem.pdf)
+
+3. A. D. Tahitoe, D. Purwitasari. "Implementasi Modifikasi Enhanced Confix Stripping Stemmer Untuk Bahasa Indonesia dengan Metode Corpus Based Stemming", Institut Teknologi Sepuluh Nopember (ITS) – Surabaya, 60111, Indonesia
+    - [http://digilib.its.ac.id/public/ITS-Undergraduate-14255-paperpdf.pdf](http://digilib.its.ac.id/public/ITS-Undergraduate-14255-paperpdf.pdf)
