@@ -1,2 +1,1 @@
 - PHP >= 5.3
-- Sastrawi juga dapat berjalan di [HHVM](http://hhvm.com)
