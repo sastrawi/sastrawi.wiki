@@ -8,8 +8,8 @@
 3. A. D. Tahitoe, D. Purwitasari. "Implementasi Modifikasi Enhanced Confix Stripping Stemmer Untuk Bahasa Indonesia dengan Metode Corpus Based Stemming", Institut Teknologi Sepuluh Nopember (ITS) – Surabaya, 60111, Indonesia
     - [http://digilib.its.ac.id/public/ITS-Undergraduate-14255-paperpdf.pdf](http://digilib.its.ac.id/public/ITS-Undergraduate-14255-paperpdf.pdf)
 
-4. New rules has been added by [Andy Librian](https://github.com/andylibrian) for sastrawi in order to correctly stem some words:
-    - __Rule 14__ (stem mentaati -> taat)
+4. New rules has been added / modified by [Andy Librian](https://github.com/andylibrian) for sastrawi in order to correctly stem some words:
+    - Modified __Rule 14__ (stem mentaati -> taat)
         
         From ECS : Rule 14 : `men{c|d|j|s|z}` -> `men-{c|d|j|s|z}`
         To       : Rule 14 : `men{c|d|j|s|t|z}` -> `men-{c|d|j|s|t|z}`
