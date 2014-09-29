@@ -6,3 +6,4 @@ Welcome to the sastrawi wiki!
 - [Resources](Resources)
 - [Roadmap](https://github.com/sastrawi/sastrawi/issues/milestones)
 - [Bug Report, Questions, Ideas](https://github.com/sastrawi/sastrawi/issues)
+- [Tutorial](Tutorial)
