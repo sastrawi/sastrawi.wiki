@@ -12,3 +12,4 @@ Ada banyak persoalan yang dihadapi pada proses _stemming_, di antaranya yaitu:
   - Suffiks, imbuhan di akhir kata: makan-**an**
   - Konfiks, imbuhan di depan dan di akhir kata: **per**-ubah-**an**
   - Infiks, imbuhan di tengah kata: k**em**ilau.
+  - Imbuhan dari bahasa asing: final-**isasi**, sosial-**isasi**
