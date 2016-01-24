@@ -48,7 +48,7 @@ Sastrawi Stemmer
 
 Seperti tertulis di Readme, Sastrawi stemmer merupakan sebuah library stemmer sederhana yang didesain untuk dapat digunakan secara mudah. Meski begitu, Sastrawi stemmer berusaha menyelesaikan persoalan-persoalan di atas.
 
-Ada beberapa algoritma Stemming Bahasa Indonesia, semuanya menghadapi tantangan yang serupa. Sastrawi stemmer menerapkan algoritma yang berbasis Nazief dan Adriani, kemudian ditingkatkan oleh Algoritma CS (Confix Stripping, kemudian ditingkatkan lagi oleh algortima ECS (Enhanced Confix Stripping), lalu ditingkatkan lagi oleh Modified ECS.
+Ada beberapa algoritma Stemming Bahasa Indonesia, semuanya menghadapi tantangan yang serupa. Sastrawi stemmer menerapkan algoritma yang berbasis Nazief dan Adriani, kemudian ditingkatkan oleh Algoritma CS (Confix Stripping), kemudian ditingkatkan lagi oleh algortima ECS (Enhanced Confix Stripping), lalu ditingkatkan lagi oleh Modified ECS.
 
 Dengan menggunakan algoritma-algoritma tersebut, banyak persoalan stemming berhasil diatasi:
 - mencegah overstemming dengan kamus kata dasar
