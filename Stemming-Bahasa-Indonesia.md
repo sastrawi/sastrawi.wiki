@@ -15,4 +15,17 @@ Ada banyak persoalan yang dihadapi pada proses _stemming_ Bahasa Indonesia, di a
   - Imbuhan dari bahasa asing: final-**isasi**, sosial-**isasi**
 
 - Word-Sense Ambiguity (Ambiguitas Rasa Kata)
+- Ketergantungan terhadap kamus / daftar kata dasar
+- Overstemming
+- Understemming
+
+- Aturan perubahan prefiks, seperti (me-) menjadi (meng-, mem-, men-, meny-)
+- Urutan stemming menjadi penting
+- Pengguna Bahasa Indonesia tidak konsisten dalam menentukan stem (secara manual)
+- Kata bentuk jamak = buku-buku (kata dasar nya buku)
+- Kata serapan dari bahasa asing = 
+- Kesalahan penulisan
+- Akronim 
+- Proper Noun (Nama Benda), misal nama orang, nama kota
+
 
