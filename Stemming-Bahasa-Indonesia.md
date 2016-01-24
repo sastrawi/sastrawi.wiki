@@ -7,7 +7,8 @@ Contohnya:
 
 Ada banyak persoalan yang dihadapi pada proses _stemming_, di antaranya yaitu:
 
-- Imbuhan pada Bahasa Indonesia cukup kompleks:
+- Imbuhan pada Bahasa Indonesia cukup kompleks, terdiri dari:
   - Prefiks, imbuhan di depan kata: **ber**-tiga
   - Suffiks, imbuhan di akhir kata: makan-**an**
   - Konfiks, imbuhan di depan dan di akhir kata: **per**-ubah-**an**
+  - Infiks, imbuhan di tengah kata: k**em**ilau.
