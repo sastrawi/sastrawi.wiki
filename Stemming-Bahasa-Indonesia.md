@@ -38,3 +38,6 @@ Ada banyak persoalan yang dihadapi pada proses _stemming_ Bahasa Indonesia, di a
 - Proper Noun (Nama Benda), misal nama orang, nama kota: Abdullah distem menjadi abdul, seharusnya tidak distem.
 
 
+Sastrawi Stemmer
+----------------
+
