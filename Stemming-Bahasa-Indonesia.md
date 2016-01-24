@@ -5,7 +5,7 @@ Contohnya:
 - membetulkan -> betul
 - berpegangan -> pegang
 
-Ada banyak persoalan yang dihadapi pada proses _stemming_, di antaranya yaitu:
+Ada banyak persoalan yang dihadapi pada proses _stemming_ Bahasa Indonesia, di antaranya yaitu:
 
 - Imbuhan pada Bahasa Indonesia cukup kompleks, terdiri dari:
   - Prefiks, imbuhan di depan kata: **ber**-tiga
