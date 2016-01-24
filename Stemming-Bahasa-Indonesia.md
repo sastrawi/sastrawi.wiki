@@ -59,7 +59,7 @@ Saat ini, Sastrawi stemmer memiliki lebih dari 40 aturan pemenggalan, dapat dili
 
 Belum semua permasalahan di atas terselesaikan:
 
-- Word-Sense Ambiguity : ber-ikan atau beri-kan?
+- Word-Sense Ambiguity : berikan menjadi ber-ikan atau beri-kan? berdesakan menjadi ber-desa-kan atau ber-desak-an?
 
   Untuk menyelesaikan soal ini, proses stemming akan membutuhkan konteks yang lebih utuh. Sastrawi belum berencana akan ke arah sana, karena hal itu akan membuat library menjadi tidak sederhana lagi. Selain itu, akan dibutuhkan corpus, yang akan membuat instalasi library menjadi lebih rumit. Di sini saya ingin mendengar pendapat pengguna Sastrawi, apakah kerumitan yang ditimbulkan, sebanding dengan naiknya success rate stemmer yang mungkin tidak banyak?
 
