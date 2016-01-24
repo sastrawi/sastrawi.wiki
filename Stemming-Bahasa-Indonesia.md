@@ -15,6 +15,11 @@ Ada banyak persoalan yang dihadapi pada proses _stemming_ Bahasa Indonesia, di a
   - Imbuhan dari bahasa asing: final-**isasi**, sosial-**isasi**
 
 - Word-Sense Ambiguity (Ambiguitas Rasa Kata)
+  Satu kata dapat memiliki dua makna (seperti misalnya homonim), dan berasal dari kata dasar yang berbeda. Contohnya:
+  - Berdesakan -> Ber-desa-kan
+  - Berdesakan -> Ber-desak-an
+
+
 - Ketergantungan terhadap kamus / daftar kata dasar
 - Overstemming
 - Understemming
