@@ -14,8 +14,7 @@ Ada banyak persoalan yang dihadapi pada proses _stemming_ Bahasa Indonesia, di a
   - Infiks, imbuhan di tengah kata: k**em**ilau.
   - Imbuhan dari bahasa asing: final-**isasi**, sosial-**isasi**
 
-- Word-Sense Ambiguity (Ambiguitas Rasa Kata)
-  Satu kata dapat memiliki dua makna (seperti misalnya homonim), dan berasal dari kata dasar yang berbeda. Contohnya:
+- Word-Sense Ambiguity (Ambiguitas Rasa Kata), yaitu satu kata dapat memiliki dua makna (seperti misalnya homonim), dan berasal dari kata dasar yang berbeda. Contohnya:
   - Berdesakan -> Ber-desa-kan
   - Berdesakan -> Ber-desak-an
 
